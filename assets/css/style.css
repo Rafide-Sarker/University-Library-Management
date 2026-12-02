@@ -1,0 +1,309 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: radial-gradient(circle at top, #161631, #070710 70%);
+    color: white;
+}
+
+/* registration  and login*/
+
+.card{
+    width: 100%;
+    max-width: 420px;
+    padding: 35px;
+    background: #10101f;
+    border: 1px solid #00e5ff;
+    border-radius: 18px;
+    box-shadow: 0 0 15px #00e5ff50;
+}
+
+.card h1{
+    text-align: center;
+    font-size: 30px;
+    color: #9292ad;
+    text-shadow: 0 0 12px #00e5ff80;
+    margin-bottom: 10px;
+}
+
+.subtitle{
+    text-align: center;
+    font-size: 13px;
+    color: #9292ad;
+    mask-border: 30px;
+    margin-bottom: 30px;
+}
+
+.input-field{
+    margin-bottom: 20px;
+}
+
+.input-field label{
+    display: block;
+    margin-bottom: 8px;
+    margin-left: 10px;
+    font-size: 14px;
+    color: #d8d8ec;
+}
+
+.input-field input{
+    width: 100%;
+    padding: 13px 15px;
+    background: #080812;
+    border: 1px solid #33334d;
+    border-radius: 8px;
+    color: white;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s ease;
+}
+
+.input-field input::placeholder{
+    color: #686880;
+}
+
+.input-field input:focus{
+    border-color: #00e5ff;
+    box-shadow: 0 0 12px #00e5ff40;
+}
+
+.submit-button{
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #00e5ff, #9333ea);
+    color: #080812;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+    margin-bottom: 20px;
+}
+
+.submit-button:hover{
+    box-shadow: 0 0 22px #00e5ff70;
+    transform: translateY(-2px);
+}
+
+.submit-button:active{
+    transform: scale(0.98);
+}
+
+.login-link{
+    color: #00e5ff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.login-link a{
+    padding-left: 20px;
+}
+
+.login-link a:hover {
+    text-shadow: 0 0 10px #00e5ff;
+}
+
+.login-link a:active {
+    color: #00e5ff80;
+    text-shadow: none;
+}
+
+/* Book Management Page */
+
+.book-page {
+    display: block;
+    height: auto;
+    min-height: 100vh;
+    padding: 30px;
+    overflow-y: auto;
+}
+
+.book-container {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    overflow-x: auto;
+}
+
+.book-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.book-header h1 {
+    font-size: 32px;
+    color: #00e5ff;
+    margin-bottom: 10px;
+}
+
+.add-book-button {
+    padding: 12px 22px;
+    background: linear-gradient(135deg, #00e5ff, #9333ea);
+    color: #080812;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+
+.add-book-button:hover {
+    box-shadow: 0 0 15px #00e5ff50;
+    transform: translateY(-2px);
+}
+
+.add-book-button:active {
+    transform: scale(0.98);
+}
+
+.header-buttons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logout-button {
+    padding: 12px 22px;
+    background: #ff335515;
+    border: 1px solid #ff3355;
+    border-radius: 8px;
+    color: #ff3355;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.logout-button:hover {
+    background: #ff3355;
+    color: #080812;
+}
+
+.logout-button:active {
+    transform: scale(0.98);
+}
+
+.books-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #10101f;
+    border: 1px solid #00e5ff50;
+}
+
+.books-table th {
+    position: sticky;
+    top: 0;
+    background: #161631;
+    color: #00e5ff;
+    padding: 16px;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.books-table td {
+    padding: 14px 16px;
+    border-bottom: 1px solid #33334d;
+    color: #d8d8ec;
+    font-size: 14px;
+}
+
+.books-table tbody tr:hover {
+    background: #1c1c35;
+}
+
+.action-buttons {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: nowrap;
+}
+
+.edit-button {
+    display: inline-block;
+    padding: 8px 18px;
+    background: #00e5ff15;
+    border: 1px solid #00e5ff;
+    border-radius: 6px;
+    color: #00e5ff;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s ease;
+    white-space: nowrap;
+    text-align: center;
+}
+
+.delete-form {
+    display: flex;
+    margin: 0;
+}
+
+.delete-button {
+    padding: 8px 18px;
+    background: #ff335515;
+    border: 1px solid #ff3355;
+    border-radius: 6px;
+    color: #ff3355;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    white-space: nowrap;
+    text-align: center;
+}
+
+.delete-button:hover {
+    background: #ff3355;
+    color: #080812;
+}
+
+.delete-button:active {
+    transform: scale(0.98);
+}
+
+.edit-button:hover {
+    background: #00e5ff;
+    color: #080812;
+}
+
+.edit-button:active {
+    transform: scale(0.98);
+}
+
+/* Insert Book */
+
+.add-book-card {
+    max-width: 550px;
+}
+
+.input-field select {
+    width: 100%;
+    padding: 13px 15px;
+    background: #080812;
+    border: 1px solid #33334d;
+    border-radius: 8px;
+    color: white;
+    font-size: 14px;
+    outline: none;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.input-field select:focus {
+    border-color: #00e5ff;
+    box-shadow: 0 0 12px #00e5ff40;
+}
+
+.input-field select option {
+    background: #10101f;
+    color: white;
+}
